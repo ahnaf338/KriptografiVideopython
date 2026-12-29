@@ -1,0 +1,21 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Java compiled output
+java_gui/out/
+*.class
+
+# Local reports and generated encrypted videos
+Laporan_*.docx
+*.enc
+
+# Environment / secrets / OS artifacts
+.env
+.env.*
+.DS_Store
+Thumbs.db
